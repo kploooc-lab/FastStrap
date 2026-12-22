@@ -1,16 +1,3 @@
 {
-  "mods": [
-    {
-      "name": "Pixel font",
-      "type": "font",
-      "url": "https://example.com/pixel.ttf",
-      "by": "Someone",
-      "sha256": "(optional)"
-    },
-    {
-      "name": "Classic oof",
-      "type": "sound",
-      "url": "https://example.com/oof.zip"
-    }
-  ]
+  "mods": []
 }
